@@ -4,6 +4,16 @@ Generates a **Facharzt-Auswertung** xlsx report for Radiology by cross-referenci
 
 Available as a **CLI tool** (master branch) and as an **iii web worker** (this branch).
 
+### Local desktop app (Windows, macOS, Linux)
+
+There is also a version for your own computer: you start one program, your browser opens a page, you choose the
+statistics file and the maps and download the Excel. No command line, nothing is sent anywhere. It lives on the branch
+[`local`](https://github.com/sebastian-hue41/RadioBefundungszahlConverter/tree/local) and is built for each system with PyInstaller.
+
+**Step-by-step installation guide:** [local_app/README.md on the branch `local`](https://github.com/sebastian-hue41/RadioBefundungszahlConverter/blob/local/local_app/README.md#1-install-and-start-it)
+
+Contributor: [Sumpf4140](https://github.com/Sumpf4140)
+
 ---
 
 ## Table of contents
