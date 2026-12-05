@@ -95,11 +95,12 @@ class TestErrorCodes:
 class TestReadmeIsShortAndComplete:
 
     def test_it_is_short(self):
-        assert len(README.splitlines()) <= 100 and len(README.split()) <= 900
+        # the installation steps for three systems take room; the rest stays as short as before
+        assert len(README.splitlines()) <= 220 and len(README.split()) <= 1900
 
     def test_how_to_start_and_how_to_use_come_first(self):
         headings = re.findall(r"^## (.*)$", README, re.M)
-        assert headings[:2] == ["1. Start it", "2. Use it"]
+        assert headings[:2] == ["1. Install and start it", "2. Use it"]
 
     def test_it_says_a_map_is_needed_and_what_it_must_look_like(self):
         text = section("3. The files you need")
