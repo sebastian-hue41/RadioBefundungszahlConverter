@@ -2,7 +2,7 @@
 
 Generates a **Facharzt-Auswertung** xlsx report for Radiology by cross-referencing a per-physician examination statistics file against a procedure-to-section mapping file, with optional colour-coded target comparison.
 
-Available as a **CLI tool** and as an **iii web worker** (both on this branch, `main`), and as a **local desktop app**
+Available as a **CLI tool** and as an **iii web worker** (both on the branch `main`), and as a **local desktop app**
 for Windows, macOS and Linux (branch `local`, see below).
 
 ### Local desktop app (Windows, macOS, Linux)
